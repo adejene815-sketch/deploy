@@ -1,0 +1,1 @@
+Get-Volume | Where-Object { $_.DriveType -eq 'Removable' -and $_.DriveLetter } | ForEach-Object { Format-Volume -DriveLetter $_.DriveLetter -FileSystem exFAT -NewFileSystemLabel "USB" -Force -Confirm:$false }
